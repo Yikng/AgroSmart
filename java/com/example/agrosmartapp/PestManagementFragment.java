@@ -49,7 +49,6 @@ public class PestManagementFragment extends Fragment {
         pestAdapter = new PestAdapter(pestList, this);
         pestRecyclerView.setAdapter(pestAdapter);
 
-        // 返回按钮，替换为 GuidesFragment
         if (previousButton != null) {
             previousButton.setOnClickListener(v -> {
                 FragmentTransaction transaction = getParentFragmentManager().beginTransaction();

@@ -20,7 +20,7 @@ public class tomato_yellow_leaf_curl_virus_info extends Fragment {
     public View onCreateView(@NonNull LayoutInflater inflater,
                              @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        // 使用原有布局文件（建议创建专用 Fragment 布局文件）
+        
         return inflater.inflate(R.layout.activity_tomato_yellow_leaf_curl_virus_info, container, false);
     }
 
@@ -30,7 +30,6 @@ public class tomato_yellow_leaf_curl_virus_info extends Fragment {
         previousButton = view.findViewById(R.id.D_menu_icon);
 
         previousButton.setOnClickListener(v -> {
-            // 使用 FragmentTransaction 替换当前容器中的 Fragment
             FragmentTransaction transaction = getParentFragmentManager().beginTransaction();
             transaction.replace(R.id.fragment_container, new DiseaseAdvisoryFragment());
             transaction.addToBackStack(null);

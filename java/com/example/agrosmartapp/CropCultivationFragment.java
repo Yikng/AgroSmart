@@ -118,7 +118,7 @@ public class CropCultivationFragment extends Fragment {
             }
             holder.itemView.setLayoutParams(params);
 
-            // 点击事件：根据 position 替换为相应的详情 Fragment
+
             holder.itemView.setOnClickListener(v -> {
                 Fragment targetFragment;
                 switch (position) {
@@ -141,7 +141,7 @@ public class CropCultivationFragment extends Fragment {
                         targetFragment = new CropCultivationFragment();
                         break;
                 }
-                // 替换当前容器内的 Fragment
+                
                 parentFragment.getParentFragmentManager().beginTransaction()
                         .replace(R.id.fragment_container, targetFragment)
                         .addToBackStack(null)

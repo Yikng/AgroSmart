@@ -494,7 +494,6 @@ public class WeatherForecast extends Fragment {
     }
 
     private String getIconUrlForWeatherCode(int code) {
-        // 使用 weatherapi.com 的图标，它们的 CDN 更稳定
         String baseUrl = "https://cdn.weatherapi.com/weather/64x64/day/";
         String iconCode;
 

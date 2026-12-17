@@ -193,7 +193,6 @@ public class PlaningCalendar extends Fragment {
         return view;
     }
 
-    /** 假设你已经有用户登录，可以返回其 usersID */
     private String getCurrentUsersID() {
         FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
         return (currentUser != null) ? currentUser.getUid() : "";
@@ -235,7 +234,6 @@ public class PlaningCalendar extends Fragment {
         String existingDocId = docIdMap.get(dateKey);
         String jobStatus = done ? "done" : "not done";
 
-        // 如果已有 docId，说明这个日期在 docIdMap 中，就直接拿这个 docId 来构造 docRef
         DocumentReference docRef;
         if (existingDocId != null) {
             docRef = jobsRef.document(existingDocId);
@@ -293,7 +291,6 @@ public class PlaningCalendar extends Fragment {
         }
     }
 
-    // --------------------- 下面是你的原逻辑：日历生成、UI显示等 --------------------
 
     private boolean isPointInsideView(float x, float y, View view) {
         if (view == null) return false;
@@ -373,7 +370,6 @@ public class PlaningCalendar extends Fragment {
                 if (done != null && done) {
                     marker.setImageResource(R.drawable.light_green_circle);
 
-                    // ====== 给已完成的日期设置长按事件(删除) ======
                     dateItem.setOnLongClickListener(v -> {
                         // 弹出对话框询问是否删除
                         new AlertDialog.Builder(getContext())

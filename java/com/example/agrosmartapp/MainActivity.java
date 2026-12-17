@@ -537,7 +537,7 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
 
 
     /**
-     * 从 Firestore 判断是否有 "pending" 状态的通知（示例）
+     * 从 Firestore 判断是否有 "pending" 状态的通知
      * 查询完后会更新 hasNewNotification，并刷新菜单
      */
     private void checkIfHasNotificationFromFirestore() {

@@ -122,7 +122,7 @@ public class FarmManagementFragment extends Fragment {
 
             holder.itemView.setLayoutParams(params);
 
-            // 点击事件：根据位置替换为对应的详情 Fragment
+            
             holder.itemView.setOnClickListener(v -> {
                 Fragment targetFragment;
                 switch (position) {
