@@ -1,0 +1,702 @@
+/* Reset some default browser styles */
+body, h1, h2, h3, p, ul, li, a {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* Set the font style for the entire website */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8F8F8;
+    color: #333;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar .img-logo {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.navbar .img-logo img {
+    height: 35px;
+    margin-right: 8px;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #49A010;
+}
+
+/* <<Hero Section Styling>> */
+/* Hero Video Styling */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    text-align: center;
+    overflow: hidden;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+    z-index: -1;
+    filter: contrast(120%) brightness(90%);
+}
+
+/* Hero Content Styling */
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.hero p span {
+    font-weight: 700;
+    color: #20E334;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #20E334;
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #333;
+    color: #20E334;
+}
+
+/* Description Section Styling */
+.description {
+    padding: 40px;
+    background-color: #fff;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+.description p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 110px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* About Us Section Styling */
+.about-us {
+    padding: 60px 20px;
+    background-color: #EFF5F5;
+    text-align: center;
+    height: 300px;
+}
+
+.about-us h2 {
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.about-us p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 110px;
+    text-align: justify;
+}
+
+/* Weather Monitoring Section Styling */
+.weather-monitoring {
+    display: flex;
+    padding: 0;
+    background-color: #005a87;
+    color: #fff;
+    height: 550px; /* 确保整个 section 填满父容器 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weather-content {
+    flex: 1;
+    padding: 20px;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+}
+
+.weather-content h3 {
+    font-size: 28px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.weather-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 500;
+    text-align: justify;
+}
+
+/* Weather Image Container */
+.weather-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    overflow: hidden; /* 裁剪图片超出部分 */
+}
+
+/* Weather Image Styling */
+/*.weather-image img {
+    /*max-width: 100%;
+    max-height: 100%;*/
+    /*width: 800px;
+    height: 800px;
+    object-fit: contain; /* 保持图片原始比例，不裁剪 */
+    /*border-radius: 10px;
+}*/
+
+.weather-image img {
+    width: 100%; /* 图片宽度设置为原来的 120% */
+    height: auto; /* 自动调整高度，保持图片比例 */
+    object-fit: contain; /* 保持原比例，不裁剪图片 */
+    border-radius: 10px;
+    transform: scale(2.08);
+    padding-right: 17px;
+    padding-top: 50px;
+}
+
+/*.weather-monitoring:hover {
+    transform: scale(1.1); /* 鼠标悬停时放大 1.2 倍 */
+/*}*/
+
+/* Crop Planning Calendar*/
+.Crop-Calendar {
+    display: flex;
+    padding: 0;
+    background-color: #6D5A4C;
+    color: #fff;
+    height: 550px; /* 确保整个 section 填满父容器 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-content {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    margin-left: 28px;
+    margin-right: 68px;
+}
+
+.calendar-content h3 {
+    font-size: 28px;
+    margin-top: 75px;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.calendar-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 500;
+    text-align: justify;
+}
+
+/* Calendar Image Container */
+.calendar-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    overflow: hidden; /* 裁剪图片超出部分 */
+}
+
+/* Calendar Image Styling */
+.calendar-image img {
+    width: 100%; /* 图片宽度设置为原来的 120% */
+    height: auto; /* 自动调整高度，保持图片比例 */
+    object-fit: contain; /* 保持原比例，不裁剪图片 */
+    border-radius: 10px;
+    transform: scale(1.8);
+    padding-right: 20px;
+}
+
+/*Tutorials & Guides Section */
+.Tutorials-Guides {
+    display: flex;
+    padding: 0;
+    background-color: #A8945F;
+    color: #fff;
+    height: 550px; /* 确保整个 section 填满父容器 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tutorials-content {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    margin-left: 26.5px;
+    margin-right: 30px;
+}
+
+.tutorials-content h3 {
+    font-size: 28px;
+    margin-top: 78px;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.tutorials-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 500;
+    margin-right: 20px;
+    text-align: justify;
+}
+
+/* Tutorials Image Container */
+.tutorials-guides-image {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    overflow: hidden; /* 裁剪图片超出部分 */
+}
+
+/* Tutorials Image Styling */
+.tutorials-guides-image img {
+    width: 100%; /* 图片宽度设置为原来的 120% */
+    height: auto; /* 自动调整高度，保持图片比例 */
+    object-fit: contain; /* 保持原比例，不裁剪图片 */
+    border-radius: 10px;
+    transform: scale(1.9);
+    padding-right: 20px;
+    padding-bottom: 50px;
+}
+
+
+/* Download Our App Section Styling */
+.download-app {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background-color: #EFF5F5;
+    color: #333;
+}
+
+.download-content {
+    flex: 1;
+}
+
+.download-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #3A7F0D;
+}
+
+.download-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.app-store-btn,
+.google-play-btn {
+    display: inline-block;
+    padding: 15px 20px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #3A7F0D;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.app-store-btn:hover,
+.google-play-btn:hover {
+    background-color: #49A010;
+}
+
+.phones-images {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.phones-images img {
+    width: 150px;
+    height: auto;
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+.phones-images img:hover {
+    transform: scale(1.2);
+}
+
+/*如果图片不对齐或需要居中*/
+/*.phones-images {
+    flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}*/
+
+
+/* footer */
+footer {
+    width: 100%;
+    height: fit-content;
+    background-color: #2c2b2b;
+    color: white;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.foot-left {
+    flex: 1;
+    margin: 10px;
+}
+
+.foot-logo {
+    display: flex;
+    align-items: center;
+    padding: 0 70px;
+}
+
+.foot-logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.contact p {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+    transition: transform 0.5s ease, font-size 0.5s ease; /* 添加平滑过渡效果 */
+}
+
+.contact {
+    padding: 0 60px;
+}
+.contact img {
+    margin-right: 10px;
+}
+
+.foot-rights {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.foot-nav ul {
+    list-style: none;
+    padding: 120px;
+    margin: 0;
+    margin-right: 100px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 25px;
+}
+
+.foot-nav li {
+    margin-right: 30px;
+}
+
+.foot-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.foot-nav a:hover {
+    text-decoration: underline;
+}
+
+/* 放大动画 */
+.enlarge {
+    font-size: 1.05em;
+    color: #20E334;
+    transform: scale(1.2);
+}
+
+
+.foot-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    padding-right: 32px;
+}
+
+.foot-main h3 {
+    margin-bottom: 10px;
+    padding: 0px;
+    padding-left: 20px;
+    font-size: 22px;
+}
+
+.up {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+  
+.down {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+  
+.card1 {
+    width: 90px;
+    height: 90px;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 90px 5px 5px 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+  
+.instagram {
+    margin-top: 1.5em;
+    margin-left: 1.2em;
+    fill: #cc39a4;
+}
+  
+.card2 {
+    width: 90px;
+    height: 90px;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 90px 5px 5px;
+    box-shadow: rgba(59, 59, 119, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+  
+.facebook {
+    margin-top: 1.5em;
+    margin-left: -.9em;
+    fill: #03A9F4;
+}
+  
+.card3 {
+    width: 90px;
+    height: 90px;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 5px 5px 90px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+  
+.whatsapp {
+    margin-top: -.6em;
+    margin-left: 1.2em;
+    fill: #00ff00;
+}
+  
+.card4 {
+    width: 90px;
+    height: 90px;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 5px 90px 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+  
+.tiktok {
+    margin-top: -6px;
+    margin-right: 10px;
+    fill: #333;
+}
+  
+.card1:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #cc39a4;
+}
+  
+.card1:hover .instagram {
+    fill: white;
+}
+  
+.card2:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #1877f2;
+}
+  
+.card2:hover .facebook {
+    fill: white;
+}
+  
+.card3:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #00ff00;
+}
+  
+.card3:hover .whatsapp {
+    fill: white;
+}
+  
+.card4:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #00F2EA;
+}
+  
+.card4:hover .tiktok {
+    fill: white;
+}
+
+/* Responsive design */
+/* For screens smaller than 768px */
+@media screen and (max-width: 768px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .head-logo {
+        padding-left: 130px;
+    }
+
+    .head-logo h2 {
+        font-size: 24px;
+    }
+
+    .head-nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .head-nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+        list-style: none;
+        padding-left: 140px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    
+    .head-nav li {
+        text-align: center;
+    }
+    
+    
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .foot-left, .foot-nav, .foot-main {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .foot-nav ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    .foot-nav li {
+        margin-right: 10px;
+        margin-bottom: 10px;
+    }
+
+    .foot-nav a {
+        font-size: 16px;
+    }
+
+    .foot-left,
+    .foot-main {
+        display: flex;
+        justify-content: center;
+    }
+
+    .up, .down {
+        padding-left: 130px;
+    }
+}

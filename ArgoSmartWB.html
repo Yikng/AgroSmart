@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSmart</title>
+    <link rel="stylesheet" href="AgroSmartCSS.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <script>
+            function enlargeContact() {
+                const email = document.querySelector('.contact p:nth-of-type(1)');
+                const phone = document.querySelector('.contact p:nth-of-type(2)');
+
+                // Adding Animation Classes
+                email.classList.add('enlarge');
+                phone.classList.add('enlarge');
+
+                // Ensure smooth animation transitions
+                setTimeout(() => {
+                    email.classList.remove('enlarge');
+                    phone.classList.remove('enlarge');
+                }, 2000);
+            }
+    </script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="homes" class="navbar">
+        <div class="img-logo">
+            <img src="ArgoSmart (Image)/logo-header.webp" alt="ArgoSmart Logo">
+            <div class="logo">AgroSmart</div>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact" onclick="enlargeContact()">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- background video -->
+        <video autoplay loop muted playsinline class="background-video" poster="ArgoSmart (Image)/Agriculture backup image.png">
+            <source src="ArgoSmart (Image)/Agriculture main page.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <!-- content -->
+        <div id="home" class="hero-content">
+            <h1>AgroSmart</h1>
+            <p>The Foundation Of Human Progress Lies In The <br><span>Strength Of Agriculture</span></p>
+            <a href="#join-us" class="btn">Join Us!</a>
+        </div>
+    </section>
+
+
+    <!-- Description Section -->
+    <section class="description">
+        <p>The agricultural sector faces various challenges, such as unpredictable weather patterns, inefficient resource planning, and limited access to agricultural knowledge, all of which negatively impact crop productivity and sustainability. 
+            To address these issues, AgroSmart offers a comprehensive application that provides farmers with intelligent tools to improve planning and productivity.</p>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-us">
+        <h2>About Us</h2>
+        <p>AgroSmart is a smart assistant that helps farmers improve farm management efficiency. It provides an all-in-one planning calendar and agricultural knowledge hub to help farmers schedule daily farming tasks, ensuring timely completion and reducing errors. 
+            At the same time, AgroSmart offers simplified farming guides and best practices to help farmers cope with challenges brought by climate change, boosting farm productivity and sustainability.</p>
+    </section>
+
+    <!-- Weather Monitoring Section -->
+   <section class="weather-monitoring">
+        <div class="weather-image">
+            <img src="ArgoSmart (Image)/Cloud.jpg" alt="Weather Monitoring Image">
+        </div>
+        <div class="weather-content">
+            <h3>Weather Monitoring</h3>
+            <p>Globally, due to climate change and fluctuations in weather patterns, farmers in many regions are facing increasingly complex challenges. Issues such as temperature fluctuations, droughts, and frequent rainfall are severely affecting agricultural productivity, making it difficult for farmers to maintain stable crop yields. 
+                However, with our real-time weather monitoring feature, AgroSmart helps farmers prevent and protect their crops from weather-related damage, thus avoiding economic losses.</p>
+        </div>
+    </section>
+
+    <!-- Crop Planning Calendar -->
+    <section class="Crop-Calendar">
+        <div class="calendar-content">
+            <h3>Crop Planning Calendar</h3>
+            <p>Without an appropriate task planning and tracking system, farmers often find it difficult to manage their daily agricultural tasks. Currently, existing tools are either too general or too complex, failing to meet the localized needs of farmers. 
+                Poor task management can lead to inefficiency, increased stress, and missed deadlines for important activities during the busy farming season. Therefore, by using the planning calendar provided by AgroSmart, farmers can more effectively plan activities and monitor tasks, ensuring timely execution of plans, reducing errors, and thereby improving labor management efficiency, relieving stress, and increasing agricultural productivity.</p>
+        </div>
+        <div class="calendar-image">
+            <img src="ArgoSmart (Image)/Planning Calendar.jpg" alt="Crops Planning Calendar Image">
+        </div>
+    </section>
+
+    <!-- Tutorials & Guides -->
+    <section class="Tutorials-Guides">
+        <div class="tutorials-guides-image">
+            <img src="ArgoSmart (Image)/Tutorials n Guides.jpg" alt="Tutorials & Guides Image">
+        </div>
+    <div class="tutorials-content">
+        <h3>Tutorials & Guides</h3>
+        <p>Many farmers still have limited access to agricultural knowledge and resources, which restricts their ability to make informed decisions, especially when it comes to acquiring agricultural technology, guidelines, and best practices. 
+           While information about agricultural practices is available online, the complexity and varying reliability of the information make it difficult for farmers to determine which resources are relevant to their specific needs. Therefore, with AgroSmart’s Tutorial and Guides feature, farmers will be able to access the latest information, simplify the complexity of the information, and provide the most reliable resources, thus helping to avoid poor agricultural decisions and improve the efficiency of agricultural practices.</p>
+    </div>
+    </section>
+
+    <!-- Download Our App Section -->
+    <section id="join-us" class="download-app">
+        <div class="download-content">
+            <h2>Download Our APP</h2>
+            <p>Get access to all our smart farming features at your fingertips. Download the AgroSmart app today!</p>
+            <div class="app-buttons">
+                <a href="https://www.apple.com/my/app-store/" class="app-store-btn" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+                <a href="https://play.google.com/store/games?hl=en" class="google-play-btn" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+            </div>
+        </div>
+        <div class="phones-images">
+            <img src="ArgoSmart (Image)/Main Page.png" alt="Phone Image 1">
+            <img src="ArgoSmart (Image)/Calendar Page.png" alt="Phone Image 2">
+            <img src="ArgoSmart (Image)/Weather Monitoring.png" alt="Phone Image 3">
+        </div>
+    </section>
+
+
+</body>
+<footer>
+    <div id="contact" class="footer-left">
+
+        <div class="foot-logo">
+            <img src="ArgoSmart (Image)/logo-header.webp" alt="ArgoSmart Logo">
+            <h2 style="width: 200px; height: 5px;">ArgoSmart</h2>
+        </div>
+
+            <div class="contact">
+                <br><br>
+                <p><img src="ArgoSmart (Image)/imail icon.png" alt="Email Icon" style="width: 60px; height: 30px;"> argosmart@gmail.com</p>
+                <p><img src="ArgoSmart (Image)/phone icon.png" alt="Phone Icon" style="width: 30px; height: 30px; padding: 0 15px"> 012 - 345 6789</p>
+            </div>
+
+            <br><br><br>
+            <p class="foot-rights">ARGOSMART &copy; 2025. All rights reserved.</p>
+
+    </div>
+
+    <div class="foot-nav">
+        <ul>
+            <li><a href="#homes">Home</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#contact" onclick="enlargeContact()">Contact us</a></li>
+        </ul>
+    </div>
+
+    <div class="foot-main">
+        <h3>Get In Touch</h3>
+
+        <div class="up">
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+          <button class="card1">
+            <svg class="instagram" fill-rule="nonzero" height="30px" width="30px" viewBox="0,0,256,256" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg"><g style="mix-blend-mode: normal" text-anchor="none" font-size="none" font-weight="none" font-family="none" stroke-dashoffset="0" stroke-dasharray="" stroke-miterlimit="10" stroke-linejoin="miter" stroke-linecap="butt" stroke-width="1" stroke="none" fill-rule="nonzero"><g transform="scale(8,8)">
+                <path d="M11.46875,5c-3.55078,0 -6.46875,2.91406 -6.46875,6.46875v9.0625c0,3.55078 2.91406,6.46875 6.46875,6.46875h9.0625c3.55078,0 6.46875,-2.91406 6.46875,-6.46875v-9.0625c0,-3.55078 -2.91406,-6.46875 -6.46875,-6.46875zM11.46875,7h9.0625c2.47266,0 4.46875,1.99609 4.46875,4.46875v9.0625c0,2.47266 -1.99609,4.46875 -4.46875,4.46875h-9.0625c-2.47266,0 -4.46875,-1.99609 -4.46875,-4.46875v-9.0625c0,-2.47266 1.99609,-4.46875 4.46875,-4.46875zM21.90625,9.1875c-0.50391,0 -0.90625,0.40234 -0.90625,0.90625c0,0.50391 0.40234,0.90625 0.90625,0.90625c0.50391,0 0.90625,-0.40234 0.90625,-0.90625c0,-0.50391 -0.40234,-0.90625 -0.90625,-0.90625zM16,10c-3.30078,0 -6,2.69922 -6,6c0,3.30078 2.69922,6 6,6c3.30078,0 6,-2.69922 6,-6c0,-3.30078 -2.69922,-6 -6,-6zM16,12c2.22266,0 4,1.77734 4,4c0,2.22266 -1.77734,4 -4,4c-2.22266,0 -4,-1.77734 -4,-4c0,-2.22266 1.77734,-4 4,-4z"></path></g></g>
+            </svg>
+          </button>
+        </a>
+
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+          <button class="card2">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="24" class="facebook" width="24">
+              <path d="M9.19795 21.5H13.198V13.4901H16.8021L17.198 9.50977H13.198V7.5C13.198 6.94772 13.6457 6.5 14.198 6.5H17.198V2.5H14.198C11.4365 2.5 9.19795 4.73858 9.19795 7.5V9.50977H7.19795L6.80206 13.4901H9.19795V21.5Z"></path>
+            </svg>
+          </button>
+        </a>
+        </div>
+
+        <div class="down">
+        <a href="https://wa.me/0123456789" target="_blank" rel="noopener noreferrer">
+          <button class="card3">
+            <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="whatsapp">
+              <path d="M19.001 4.908A9.817 9.817 0 0 0 11.992 2C6.534 2 2.085 6.448 2.08 11.908c0 1.748.458 3.45 1.321 4.956L2 22l5.255-1.377a9.916 9.916 0 0 0 4.737 1.206h.005c5.46 0 9.908-4.448 9.913-9.913A9.872 9.872 0 0 0 19 4.908h.001ZM11.992 20.15A8.216 8.216 0 0 1 7.797 19l-.3-.18-3.117.818.833-3.041-.196-.314a8.2 8.2 0 0 1-1.258-4.381c0-4.533 3.696-8.23 8.239-8.23a8.2 8.2 0 0 1 5.825 2.413 8.196 8.196 0 0 1 2.41 5.825c-.006 4.55-3.702 8.24-8.24 8.24Zm4.52-6.167c-.247-.124-1.463-.723-1.692-.808-.228-.08-.394-.123-.556.124-.166.246-.641.808-.784.969-.143.166-.29.185-.537.062-.247-.125-1.045-.385-1.99-1.23-.738-.657-1.232-1.47-1.38-1.716-.142-.247-.013-.38.11-.504.11-.11.247-.29.37-.432.126-.143.167-.248.248-.413.082-.167.043-.31-.018-.433-.063-.124-.557-1.345-.765-1.838-.2-.486-.404-.419-.557-.425-.142-.009-.309-.009-.475-.009a.911.911 0 0 0-.661.31c-.228.247-.864.845-.864 2.067 0 1.22.888 2.395 1.013 2.56.122.167 1.742 2.666 4.229 3.74.587.257 1.05.408 1.41.523.595.19 1.13.162 1.558.1.475-.072 1.464-.6 1.673-1.178.205-.58.205-1.075.142-1.18-.061-.104-.227-.165-.475-.29Z"></path>
+            </svg>
+          </button>
+        </a>
+
+        <a href="https://www.tiktok.com/foryou" target="_blank" rel="noopener noreferrer">
+          <button class="card4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.86em" height="2.05em" viewBox="0 0 256 290" class="tiktok">
+                <path fill="#ff004f" d="M189.72 104.421c18.678 13.345 41.56 21.197 66.273 21.197v-47.53a67 67 0 0 1-13.918-1.456v37.413c-24.711 0-47.59-7.851-66.272-21.195v96.996c0 48.523-39.356 87.855-87.9 87.855c-18.113 0-34.949-5.473-48.934-14.86c15.962 16.313 38.222 26.432 62.848 26.432c48.548 0 87.905-39.332 87.905-87.857v-96.995zm17.17-47.952c-9.546-10.423-15.814-23.893-17.17-38.785v-6.113h-13.189c3.32 18.927 14.644 35.097 30.358 44.898M69.673 225.607a40 40 0 0 1-8.203-24.33c0-22.192 18.001-40.186 40.21-40.186a40.3 40.3 0 0 1 12.197 1.883v-48.593c-4.61-.631-9.262-.9-13.912-.801v37.822a40.3 40.3 0 0 0-12.203-1.882c-22.208 0-40.208 17.992-40.208 40.187c0 15.694 8.997 29.281 22.119 35.9"/>
+                <path d="M175.803 92.849c18.683 13.344 41.56 21.195 66.272 21.195V76.631c-13.794-2.937-26.005-10.141-35.186-20.162c-15.715-9.802-27.038-25.972-30.358-44.898h-34.643v189.843c-.079 22.132-18.049 40.052-40.21 40.052c-13.058 0-24.66-6.221-32.007-15.86c-13.12-6.618-22.118-20.206-22.118-35.898c0-22.193 18-40.187 40.208-40.187c4.255 0 8.356.662 12.203 1.882v-37.822c-47.692.985-86.047 39.933-86.047 87.834c0 23.912 9.551 45.589 25.053 61.428c13.985 9.385 30.82 14.86 48.934 14.86c48.545 0 87.9-39.335 87.9-87.857z"/>
+                <path fill="#00f2ea" d="M242.075 76.63V66.516a66.3 66.3 0 0 1-35.186-10.047a66.47 66.47 0 0 0 35.186 20.163M176.53 11.57a68 68 0 0 1-.728-5.457V0h-47.834v189.845c-.076 22.13-18.046 40.05-40.208 40.05a40.06 40.06 0 0 1-18.09-4.287c7.347 9.637 18.949 15.857 32.007 15.857c22.16 0 40.132-17.918 40.21-40.05V11.571zM99.966 113.58v-10.769a89 89 0 0 0-12.061-.818C39.355 101.993 0 141.327 0 189.845c0 30.419 15.467 57.227 38.971 72.996c-15.502-15.838-25.053-37.516-25.053-61.427c0-47.9 38.354-86.848 86.048-87.833"/>
+            </svg>
+          </button>
+        </a>
+        </div>
+    </div>
+</footer>
+</html>
