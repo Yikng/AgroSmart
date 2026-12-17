@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/weather"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6"
+    tools:context=".weather_monitoring">
+
+    <!-- Scroll Content -->
+    <ScrollView
+        android:id="@+id/weathers"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Background Layout -->
+            <RelativeLayout
+                android:id="@+id/background"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Upper half of the background -->
+                <ImageView
+                    android:id="@+id/top_background"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/weather" />
+
+                <!-- Bottom half of the background -->
+                <ImageView
+                    android:id="@+id/bottom_background"
+                    android:layout_width="match_parent"
+                    android:layout_height="880dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/weather_background_dark_blue"
+                    android:layout_below="@id/top_background" />
+
+
+                <!--Weather info-->
+                <LinearLayout
+                    android:id="@+id/weather_info"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+
+                    <!-- date -->
+                    <TextView
+                        android:id="@+id/date_data"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="18 March 24"
+                        android:textSize="16sp"
+                        android:textColor="#566B84"
+                        android:textStyle="bold"
+                        android:gravity="center" />
+
+                    <!-- location -->
+                    <TextView
+                        android:id="@+id/location"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="My Location"
+                        android:textSize="22sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:gravity="center" />
+
+                    <!-- location name -->
+                    <TextView
+                        android:id="@+id/location_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:text="SUBANG JAYA"
+                        android:textSize="14sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:gravity="center" />
+
+                    <!-- temperature -->
+                    <TextView
+                        android:id="@+id/current_temp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginBottom="20dp"
+                        android:gravity="center"
+                        android:text="24°C"
+                        android:textColor="#FFFFFF"
+                        android:textSize="46sp"
+                        android:textStyle="bold" />
+
+                    <!-- weather describe -->
+                    <TextView
+                        android:id="@+id/weather_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cloudy"
+                        android:layout_marginTop="-13dp"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center" />
+
+
+                    <!-- other weather information -->
+                    <LinearLayout
+                        android:id="@+id/content_container"
+                        android:layout_width="400dp"
+                        android:layout_height="140dp"
+                        android:layout_marginTop="20dp"
+                        android:padding="16dp"
+                        android:background="#C1D0DF"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+
+
+                        <!-- Rainfall -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="130dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/umbrella"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:src="@drawable/precipitation_umbrella" />
+
+                            <TextView
+                                android:id="@+id/precipitation"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Precipitation\n30%"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="#FFFFFF"
+                                android:gravity="center" />
+                        </LinearLayout>
+
+                        <!-- humidity -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="130dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/humidity_icon"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:src="@drawable/humidity" />
+
+                            <TextView
+                                android:id="@+id/humidity"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Humidity\n20%"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="#FFFFFF"
+                                android:gravity="center" />
+                        </LinearLayout>
+
+                        <!-- wind -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="130dp"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:layout_weight="1">
+
+                            <ImageView
+                                android:id="@+id/wind"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:src="@drawable/wind" />
+
+                            <TextView
+                                android:id="@+id/wind_speed"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Wind Speed\n9 km/h"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="#FFFFFF"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!--Hourly Forecast-->
+                <RelativeLayout
+                    android:id="@+id/hourly_forecast"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/weather_info"
+                    android:layout_marginBottom="20dp">
+
+                    <TextView
+                        android:id="@+id/hourly_forecast_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="HOURLY FORECAST"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginLeft="20dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"/>
+
+                    <!-- RecyclerView -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/hourly_forecast_recycler"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/hourly_forecast_title"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginLeft="10dp"
+                        android:orientation="horizontal"
+                        android:scrollbars="horizontal" />
+
+                </RelativeLayout>
+
+                <!-- Weekly Forecast Section -->
+                <RelativeLayout
+                    android:id="@+id/weekly_forecast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/hourly_forecast"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="20dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:background="#C1D0DF">
+
+                    <TextView
+                        android:id="@+id/weekly_forecast_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="WEEKLY FORECAST"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginLeft="20dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF" />
+
+                    <!-- Vertical RecyclerView for Weekly Forecast -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/weekly_forecast_recycler"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/weekly_forecast_title"
+                        tools:listitem="@layout/item_weekly_weather"
+                        android:layout_marginTop="5dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginBottom="8dp" />
+                </RelativeLayout>
+
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

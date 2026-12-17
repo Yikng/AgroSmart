@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ToolbarTitleStyle" parent="@style/TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <!-- bold -->
+        <item name="android:textStyle">bold</item>
+
+        <item name="android:textColor">#161D15</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/Spider_mites"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6"
+    tools:context=".spider_mites_info">
+
+    <!-- Scroll Content -->
+    <ScrollView
+        android:id="@+id/pest_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/spider_mites_image"
+                android:layout_width="wrap_content"
+                android:layout_height="355dp"
+                android:layout_marginTop="-10dp"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/spider_mites" />
+
+            <!-- Spider Mites Knowledge -->
+            <RelativeLayout
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/spider_mites_image">
+
+                <!-- Back Arrow Icon -->
+                <ImageView
+                    android:id="@+id/P_menu_icon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginLeft="15dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/back_arrow"
+                    android:contentDescription="Back Arrow Icon" />
+
+                <TextView
+                    android:id="@+id/spider_mites_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/P_menu_icon"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="17dp"
+                    android:text="Spider Mites:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/spider_mites_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/spider_mites_title"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/spider_mites"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Causes of Their Appearance -->
+                <TextView
+                    android:id="@+id/spider_mites_appearance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="22dp"
+                    android:layout_below="@id/spider_mites_desc"
+                    android:text="What Causes Their Appearance:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/causes_appearance_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/spider_mites_appearance"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/spider_mites_causes_appearance"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Controls -->
+                <TextView
+                    android:id="@+id/spider_mites_controls"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="22dp"
+                    android:layout_below="@id/causes_appearance_info"
+                    android:text="Controls:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/controls_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/spider_mites_controls"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/spider_mites_control"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

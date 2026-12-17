@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/calendar_check_job"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="0dp"
+    android:elevation="4dp">
+
+    <RelativeLayout
+        android:id="@+id/check_part"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/done_icon_background"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="140dp"
+            android:layout_marginRight="145dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/green_background"
+            android:background="@drawable/calendar_rounded_background"
+            android:clipToOutline="true" />
+
+        <TextView
+            android:id="@+id/done_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="11dp"
+            android:layout_marginLeft="177dp"
+            android:text="Done Plan"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+        <ImageView
+            android:id="@+id/remove_icon_background"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="290dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/red_background"
+            android:background="@drawable/calendar_rounded_background"
+            android:clipToOutline="true" />
+
+        <TextView
+            android:id="@+id/remove_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="312dp"
+            android:text="Remove Plan"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/black_background_part"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:clickable="true"
+        android:focusable="true">
+
+
+        <ImageView
+            android:id="@+id/black_background_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop"
+            android:src="@drawable/black_color_background"
+            android:background="@drawable/calendar_rounded_background"
+            android:clipToOutline="true"
+            android:layout_centerHorizontal="true"/>
+
+        <TextView
+            android:id="@+id/date_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="15dp"
+            android:text="14 February 2025 Friday"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_centerHorizontal="true"/>
+
+        <ImageView
+            android:id="@+id/yellow_circle"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:scaleType="fitXY"
+            android:layout_marginTop="23dp"
+            android:layout_marginRight="-80dp"
+            android:src="@drawable/yellow_circle"
+            android:contentDescription="Calendar circle"
+            android:layout_alignParentTop="true"
+            android:layout_toLeftOf="@+id/date_label"/>
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/cream_background_part"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="110dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/cream_background"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/cream_color_background"
+            android:background="@drawable/calendar_rounded_background"
+            android:clipToOutline="true" />
+
+        <TextView
+            android:id="@+id/today_job"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginLeft="30dp"
+            android:text="Today Job:"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"/>
+
+        <TextView
+            android:id="@+id/job_describe_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/today_job"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="50dp"
+            android:text="- Maintenance"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <Button
+            android:id="@+id/edit_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/job_describe_label"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="30dp"
+            android:text="Edit"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@color/colorAccent"/>
+
+        <Button
+            android:id="@+id/C_continue_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/job_describe_label"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="310dp"
+            android:text="Continue"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:backgroundTint="@color/colorAccent"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

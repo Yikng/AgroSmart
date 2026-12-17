@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6"
+    tools:context=".MainActivity">
+
+
+    <!-- Weather Monitoring Card -->
+    <RelativeLayout
+        android:id="@+id/weather_card"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:elevation="4dp"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/weather_backgroundColor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitEnd"
+            android:src="@drawable/weather_monitoring_background_blue_color"
+            android:contentDescription="background_blue_Color"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <!-- Background Weather Image -->
+        <ImageView
+            android:id="@+id/weather_background"
+            android:layout_width="209dp"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/cloud"
+            android:contentDescription="Weather Background"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <ImageView
+            android:id="@+id/weather_cloud"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:scaleType="fitXY"
+            android:layout_marginTop="80dp"
+            android:layout_marginLeft="230dp"
+            android:src="@drawable/cloudy_day"
+            android:contentDescription="Weather Cloud icon"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <TextView
+            android:id="@+id/weather_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Weather\nForecast"
+            android:textAlignment="center"
+            android:layout_marginLeft="62dp"
+            android:layout_marginTop="55dp"
+            android:textColor="#F6F6F6"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true" />
+
+        <TextView
+            android:id="@+id/weather_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/weather_title"
+            android:layout_marginLeft="250dp"
+            android:layout_marginTop="-84dp"
+            android:textAlignment="center"
+            android:text="18 March 24"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:textColor="#F6F6F6"
+            android:layout_alignParentStart="true"/>
+
+        <TextView
+            android:id="@+id/weather_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/weather_title"
+            android:layout_marginLeft="280dp"
+            android:layout_marginTop="-54dp"
+            android:textAlignment="center"
+            android:text="Now"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:textColor="#2C719C"
+            android:layout_alignParentStart="true"/>
+
+        <TextView
+            android:id="@+id/weather_temperature"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/weather_date"
+            android:layout_marginTop="45dp"
+            android:layout_marginLeft="285dp"
+            android:text="24°C"
+            android:textColor="#F6F6F6"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"/>
+    </RelativeLayout>
+
+
+    <!-- Crop Planning Calendar Card -->
+    <RelativeLayout
+        android:id="@+id/crop_calendar_card"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/weather_card"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:elevation="4dp"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/planning_backgroundColor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/planning_calendar_background_browncolor"
+            android:contentDescription="background_blue_Color"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <ImageView
+            android:id="@+id/planning_background"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/planning_calendar"
+            android:contentDescription="Planning_Calendar Background"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <ImageView
+            android:id="@+id/planning_circle"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:scaleType="fitXY"
+            android:layout_marginTop="142dp"
+            android:layout_marginLeft="28dp"
+            android:src="@drawable/red_circle"
+            android:contentDescription="Planning_Calendar circle"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true" />
+
+        <TextView
+            android:id="@+id/crop_calendar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crop Planning Calendar"
+            android:layout_marginTop="53dp"
+            android:layout_marginLeft="63dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/crop_calendar_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/crop_calendar_title"
+            android:layout_marginTop="51dp"
+            android:layout_marginLeft="58dp"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:text="4 April 2025 Friday"
+            android:textColor="#FFFFFF" />
+    </RelativeLayout>
+
+
+    <!-- Tutorials and Guides Card -->
+    <RelativeLayout
+        android:id="@+id/tutorials_card"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/crop_calendar_card"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:elevation="4dp"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/tutorials_background"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/tutorials"
+            android:contentDescription="Tutorials_Guides Background"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"/>
+
+        <TextView
+            android:id="@+id/tutorials_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tutorials and Guides"
+            android:layout_marginTop="69dp"
+            android:layout_marginLeft="79dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#F6F6F6" />
+    </RelativeLayout>
+
+</RelativeLayout>

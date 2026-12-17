@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/no_notification_icon"
+        android:alpha="0.5"/>
+
+    <TextView
+        android:id="@+id/reminding_not_notification"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="\t\t\t\t\t\t\tOpps !!\nNo notifications yet."
+        android:textSize="16sp"
+        android:textColor="#757575"/>
+
+</LinearLayout>

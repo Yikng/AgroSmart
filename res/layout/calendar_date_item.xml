@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/calendar_date"
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:layout_margin="0dp">
+
+    <!-- marking yellow circle，default gone -->
+    <ImageView
+        android:id="@+id/marker"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:src="@drawable/light_yellow_circle" />
+
+    <!-- show date number -->
+    <TextView
+        android:id="@+id/date_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="1"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:textSize="20sp"
+        android:layout_gravity="center"/>
+</FrameLayout>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F6F6F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <!-- Disease Advisory -->
+        <RelativeLayout
+            android:id="@+id/Disease_Advisory_card"
+            android:layout_width="match_parent"
+            android:layout_height="205dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginTop="20dp"
+            android:elevation="4dp"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/Disease_background"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/disease_advisory"
+                android:contentDescription="Disease Advisory Background"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"/>
+
+            <TextView
+                android:id="@+id/disease_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disease Advisory"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#F6F6F6"/>
+        </RelativeLayout>
+
+        <!-- Pest Management -->
+        <RelativeLayout
+            android:id="@+id/Pest_management_card"
+            android:layout_width="match_parent"
+            android:layout_height="205dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:elevation="4dp"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/pest_background"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/pest_management"
+                android:contentDescription="Pest_Management Background"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"/>
+
+            <TextView
+                android:id="@+id/pests_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pest Management"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#F6F6F6"/>
+        </RelativeLayout>
+
+        <!-- Crop Cultivation -->
+        <RelativeLayout
+            android:id="@+id/Crop_cultivation_card"
+            android:layout_width="match_parent"
+            android:layout_height="205dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:elevation="4dp"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/crop_background"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/crop_cultivation"
+                android:contentDescription="Crop_Cultivation Background"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"/>
+
+            <TextView
+                android:id="@+id/crops_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Crop Cultivation"
+                android:layout_centerVertical="true"
+                android:layout_centerHorizontal="true"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#F6F6F6"/>
+        </RelativeLayout>
+
+        <!-- Farm Management -->
+        <RelativeLayout
+            android:id="@+id/Farm_management_card"
+            android:layout_width="match_parent"
+            android:layout_height="205dp"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:elevation="4dp"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/farm_background"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/farm_management"
+                android:contentDescription="Farm_Management Background"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"/>
+
+            <TextView
+                android:id="@+id/farms_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Farm Management"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="69dp"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#F6F6F6"/>
+        </RelativeLayout>
+
+    </LinearLayout>
+</ScrollView>

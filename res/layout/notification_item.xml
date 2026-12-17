@@ -1,0 +1,105 @@
+<!-- notification_item.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notification_item_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="5dp"
+    android:padding="8dp"
+    android:background="#FFFFFF">
+
+
+    <RelativeLayout
+        android:id="@+id/notice_n_trash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <!-- Notification title or alert text -->
+        <TextView
+            android:id="@+id/notification_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="10dp"
+            android:text="@string/crop_planning_calendarUnderline"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#161D15"/>
+
+        <!-- trash icon -->
+        <ImageView
+            android:id="@+id/trash_icon"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginTop="8dp"
+            android:layout_toEndOf="@+id/notification_title"
+            android:src="@drawable/trash_icon"
+            android:layout_marginStart="30dp"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/ding_dong"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/notice_n_trash"
+        android:text="@string/ding_dong_notification"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#161D15"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp"/>
+
+    <!-- notification details -->
+    <TextView
+        android:id="@+id/notification_detail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ding_dong"
+        android:text="Don't forget your job on 4 April 2025 (Friday). \n\nWork still need to be done:\n\n\t\t\t\t- Maintenance"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#161D15"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="15dp"
+        android:textAlignment="viewStart"
+        android:justificationMode="inter_word"/>
+
+
+    <RelativeLayout
+        android:id="@+id/date_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/notification_detail"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:id="@+id/date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Today"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#161D15"
+            android:layout_marginStart="10dp" />
+
+        <TextView
+            android:id="@+id/time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7:20 p.m."
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#161D15"
+            android:layout_marginStart="200dp" />
+
+    </RelativeLayout>
+
+    <!-- split line -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_below="@+id/date_time"
+        android:layout_marginTop="8dp"
+        android:background="#D6D6D6" />
+
+</RelativeLayout>

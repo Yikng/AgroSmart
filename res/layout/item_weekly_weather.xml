@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Horizontal layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+    <!--Day-->
+    <TextView
+        android:id="@+id/weekly_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Today"
+        android:textSize="19dp"
+        android:textStyle="bold"/>
+
+    <ImageView
+        android:id="@+id/weekly_icon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/cloudy2"/>
+
+    <RelativeLayout
+        android:id="@+id/temp_seekbar_2temp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <!-- Minimum temperature -->
+        <TextView
+            android:id="@+id/weekly_min_temp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="24°C"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- temperature seekbar -->
+        <SeekBar
+            android:id="@+id/temperature_seekbar"
+            android:layout_width="140dp"
+            android:layout_height="14dp"
+            android:layout_marginTop="3.5dp"
+            android:layout_marginStart="40dp"
+            style="@style/CustomSeekBarStyle"
+            android:contentDescription="temp_seekbar"
+            android:progress="50"
+            android:max="100"
+            android:enabled="false"
+            android:focusable="false"
+            android:clickable="false"/>
+
+    <!-- maximum temperature -->
+    <TextView
+        android:id="@+id/weekly_max_temp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="180dp"
+        android:text="30°C"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#666666" />
+
+    </RelativeLayout>
+
+</LinearLayout>
+
+    <!-- Split Line -->
+    <View
+    android:layout_width="match_parent"
+    android:layout_height="2dp"
+    android:layout_marginTop="2dp"
+    android:background="#7D93A8" />
+
+</LinearLayout>

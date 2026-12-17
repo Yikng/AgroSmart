@@ -1,0 +1,366 @@
+<resources>
+    <string name="app_name">AgroSmartApp</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+
+    <string name="AgroSmart">AgroSmart</string>
+    <string name="Login">Login</string>
+    <string name="sign_up_here">No Account Yet? Sign Up Here.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_pass">Forgot Password?</string>
+    <string name="reset">Reset here!</string>
+    <string name="create_acc">Create New\nAccount</string>
+    <string name="login_here">Already Registered? Login Here.</string>
+    <string name="email">Email</string>
+    <string name="phone_num">Phone Number</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="name_hint">Enter your username</string>
+    <string name="email_hint">jackson@email.com</string>
+    <string name="phone_hint">0123456789</string>
+    <string name="pass_hint">abc1234=</string>
+    <string name="tutorials_and_guides">Tutorials and Guides</string>
+    <string name="crop_planning_calendar">Crop Planning Calendar</string>
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="home">Home</string>
+    <string name="logout">Logout</string>
+    <string name="open_nav">Open Menu</string>
+    <string name="close_nav">Close Menu</string>
+
+    //Activity_main xml
+    <string name="crop_planning_calendarUnderline"><u>Crop Planning Calendar</u></string>
+    <string name="ding_dong_notification">Ding Dong! !</string>
+
+    /* ======== Disease Advisory ======== */
+    //Powdery Mildew
+    <string name="powdery_mildew">Powdery mildew is a common fungal disease that affects a wide variety of crops. It is characterized by the presence of white or grayish powdery spots on the leaves, stems, and sometimes fruits of the plant.
+        The disease is caused by several species of fungi, primarily from the genera Erysiphe, Sphaerotheca, and Podosphaera.</string>
+
+    <string name="powdery_mildew_symptoms">- Powdery mildew fungi thrive in warm, dry climates.
+                                           \n\n- The disease can spread rapidly in conditions of high humidity, especially in dense plantings where air circulation is poor.
+                                           \n\n- Overhead watering, which leaves foliage wet for extended periods, can exacerbate the problem.
+                                           \n\n- Spores are spread by wind, insects, and human activity.</string>
+
+    <string name="powder_mildew_prevention"><b>Proper Spacing:</b>\nEnsure adequate spacing between plants to promote good air circulation.
+                                            \n\n<b>Resistant Varieties:</b>\nUse plant varieties that are resistant or tolerant to powdery mildew.
+                                            \n\n<b>Watering Practices:</b>\nAvoid overhead watering; instead, use drip irrigation to keep foliage dry.
+                                            \n\n<b>Sanitation:</b>\nRemove and destroy infected plant debris to reduce sources of infection.
+                                            \n\n<b>Crop Rotation:</b>\nRotate crops to avoid planting susceptible crops in the same location year after year.</string>
+
+    //Apple Mosaic Virus
+    <string name="apple_mosaic_virus">Apple Mosaic Virus (ApMV) is a viral disease that affects apple trees and several other fruit and ornamental trees. It is caused by the Apple mosaic virus, which belongs to the genus Ilarvirus.
+        This virus leads to characteristic yellow or pale green mottling and mosaic patterns on the leaves, reducing the overall health and productivity of the affected trees.</string>
+
+    <string name="apple_mosaic_virus_symptoms">- Irregular yellow or pale green patches on the leaves, creating a mosaic-like pattern.
+                                                \n\n- Leaves may become curled, twisted, or deformed.
+                                                \n\n- Infected trees may exhibit stunted growth and reduced vigor.
+                                                \n\n- The quality and quantity of fruit production may decline.
+                                                \n\n- Symptoms are often more pronounced in the spring and may become less noticeable as the season progresses.</string>
+
+    <string name="apple_mosaic_virus_prevention"><b>Virus-Free Stock:</b>\nUse certified virus-free planting material.
+                                                 \n\n<b>Sanitation:</b>\nRemove and destroy infected trees or affected branches to limit the spread.
+                                                 \n\n<b>Tool Disinfection:</b>\nSterilize pruning tools between trees to avoid mechanical transmission.
+                                                 \n\n<b>Cultural Practices:</b>\nMaintain balanced fertilization and proper irrigation to strengthen tree immunity.
+                                                 \n\n<b>Monitoring:</b>\nRegularly inspect orchards and remove any volunteer plants that may serve as virus reservoirs.</string>
+
+    //Tomato Yellow Leaf Curl Virus
+    <string name="tomato_yellow_leaf_curl_virus">Tomato Yellow Leaf Curl Virus (TYLCV) is a viral disease that primarily affects tomato plants, causing yellowing, curling of leaves, and stunted growth; the virus is mainly transmitted by the silverleaf whitefly.</string>
+
+    <string name="tomato_yellow_leaf_curl_virus_symptoms">- Yellowing and upward curling of the leaves.
+                                                          \n\n- Stunted plant growth and reduced fruit set.
+                                                          \n\n- Leaf distortion and chlorosis.
+                                                          \n\n- In severe cases, overall plant decline.</string>
+
+    <string name="tomato_yellow_leaf_curl_virus_prevention"><b>Vector Control:</b>\nMonitor and control whitefly populations through insecticides and biological controls.
+                                                            \n\n<b>Resistant Varieties:</b>\nPlant tomato varieties that are resistant or tolerant to Tomato Yellow Leaf Curl Virus (TYLCV).
+                                                            \n\n<b>Sanitation:</b>\nRemove and destroy infected plants to limit virus spread.
+                                                            \n\n<b>Reflective Mulches:</b>\nUse reflective mulches to deter whiteflies.
+                                                            \n\n<b>Crop Rotation:</b>\nAvoid planting tomatoes in the same area in successive seasons.</string>
+
+    //Bean Golden Mosaic Virus
+    <string name="bean_golden_mosaic_virus">Bean Golden Mosaic Virus is a viral disease that affects bean crops, causing golden-yellow mosaic patterns on the leaves and resulting in stunted growth and yield loss; the virus is typically transmitted by whiteflies.</string>
+
+    <string name="bean_golden_mosaic_virus_symptoms">- Golden-yellow mosaic or mottling on the leaves.
+                                                     \n\n- Leaf curling and distortion.
+                                                     \n\n- Overall stunted plant growth.
+                                                     \n\n- Reduced pod formation and lower yields.</string>
+
+    <string name="bean_golden_mosaic_virus_prevention"><b>Resistant Varieties:</b>\nUse bean cultivars that are resistant to mosaic viruses.
+                                                       \n\n<b>Whitefly Control:</b>\nImplement measures to reduce whitefly populations (e.g., insecticidal soaps, reflective mulches).
+                                                       \n\n<b>Sanitation:</b>\nRemove and destroy infected plants and crop debris.
+                                                       \n\n<b>Crop Rotation:</b>\nRotate with non-host crops to reduce virus reservoirs.
+                                                       \n\n<b>Field Hygiene:</b>\nRegularly monitor fields and control weeds that may harbor the virus.</string>
+
+    //Rusts
+    <string name="rusts">Rusts are a group of fungal diseases that affect a wide range of plants, characterized by the appearance of reddish-brown, orange, or yellow pustules on leaves and stems; they are caused by various species of fungi in the order Pucciniales and can lead to significant yield loss.</string>
+
+    <string name="rusts_symptoms">- Rust-colored pustules or spots on leaves and stems.
+                                  \n\n- Premature leaf drop due to severe infection.
+                                  \n\n- Reduced photosynthetic area leading to stunted growth.
+                                  \n\n- Infected plants may exhibit an overall decline in vigor.</string>
+
+    <string name="rusts_prevention"><b>Resistant Varieties:</b>\nCultivate plant varieties that are resistant to rust diseases.
+                                    \n\n<b>Fungicide Application:</b>\nApply appropriate fungicides when environmental conditions favor rust development.
+                                    \n\n<b>Proper Spacing:</b>\nEnsure adequate plant spacing to improve air circulation and reduce humidity.
+                                    \n\n<b>Sanitation:</b>\nRemove and destroy infected plant material to eliminate sources of inoculum.
+                                    \n\n<b>Crop Rotation:</b>\nRotate crops to prevent the buildup of rust pathogens in the soil.</string>
+
+    //Tobacco Mosaic Virus
+    <string name="tobacco_mosaic_virus">Tobacco Mosaic Virus (TMV) is a highly contagious viral disease that primarily affects tobacco plants but can also infect many other species, causing mottling and discoloration of leaves and reducing plant vigor; it is easily spread by mechanical means such as contaminated tools and hands.</string>
+
+    <string name="tobacco_mosaic_virus_symptoms">- Mosaic patterns with mottling and discoloration on the leaves.
+                                                 \n\n- Leaf distortion, including curling or crinkling.
+                                                 \n\n- Stunted growth and reduced yield.
+                                                 \n\n- Persistent infection that can affect subsequent crops if not controlled.</string>
+
+    <string name="tobacco_mosaic_virus_prevention"><b>Resistant Varieties:</b>\nPlant tobacco or other susceptible crops with varieties resistant to TMV.
+                                                   \n\n<b>Sanitation:</b>\nRegularly disinfect tools, equipment, and hands to prevent mechanical spread.
+                                                   \n\n<b>Cultural Practices:</b>\nAvoid handling plants when wet to reduce virus transmission.
+                                                   \n\n<b>Removal:</b>\nEradicate and destroy infected plants immediately.
+                                                   \n\n<b>Crop Rotation:</b>\nRotate crops and avoid planting highly susceptible species consecutively.</string>
+
+
+    /* ======== Pest Management ======== */
+    //Rats and Mice
+    <string name="rats_n_mice">Rats and mice are significant pests in agricultural settings, causing extensive damage to crops and stored produce.
+        These rodents are notorious for gnawing on plants, seeds, and fruits, leading to considerable economic losses and potential health risks due to contamination.</string>
+
+    <string name="rats_n_mice_causes_appearance">- Abundant food sources from crops and stored grains.
+                                                 \n\n- Availability of shelter around farm buildings and cluttered areas.
+                                                 \n\n- Favorable warm weather and environmental conditions.
+                                                 \n\n- Poor sanitation and waste management practices.</string>
+
+    <string name="rats_n_mice_control"><b>Traps:</b>\nUse snap traps, glue boards, and live traps to capture rats and mice.
+                                       \n\n<b>Baits:</b>\nPlace rodenticides in tamper-proof bait stations. Use caution to avoid harming non-target animals.
+                                       \n\n<b>Natural Predators:</b>\nEncourage the presence of predators like owls, snakes, and cats in outdoor settings.
+                                       \n\n<b>Professional Pest Control:</b>\nConsider hiring a professional pest control service for severe infestations.</string>
+
+
+    //Aphids
+    <string name="aphids">Aphids are small, soft-bodied insects that are common pests in many agricultural crops. They feed by sucking sap from plants, which can cause significant damage to crops and lead to reduced yields.
+        Aphids can also transmit plant viruses, exacerbating the damage.</string>
+
+    <string name="aphids_causes_appearance">- Over-fertilization with nitrogen leading to lush, tender plant growth.
+                                            \n\n- Warm and humid conditions that favor rapid reproduction.
+                                            \n\n- Dense crop stands with poor air circulation.
+                                            \n\n- Absence or low numbers of natural predators.</string>
+
+    <string name="aphids_control"><b>Biological Control:</b>\nIntroduce or encourage natural predators such as ladybugs, lacewings, and parasitic wasps. These beneficial insects can help keep aphid populations in check.
+                                  \n\n<b>Mechanical Control:</b>\nUse a strong stream of water to dislodge aphids from plants. Regularly inspect and remove aphids by hand if feasible.
+                                  \n\n<b>Chemical Control:</b>\nApply insecticidal soaps, neem oil, or horticultural oils to manage aphid populations. Use chemical insecticides as a last resort and follow label instructions carefully to minimize impact on beneficial insects.</string>
+
+    //Spider Mites
+    <string name="spider_mites">Spider mites are minute arachnids—not insects—that feed on plant sap by piercing plant tissues, often causing stippling, yellowing, and browning of leaves. They reproduce very rapidly under hot, dry conditions and are typically found on the undersides of leaves, where their feeding damages chlorophyll and weakens the plant.
+        In severe infestations, their fine webbing can cover foliage, further hindering photosynthesis and plant vigor.</string>
+
+    <string name="spider_mites_causes_appearance">- Hot and dry weather conditions.
+                                                  \n\n- Plant stress due to drought or nutrient deficiencies.
+                                                  \n\n- Overuse of broad-spectrum insecticides that eliminate natural predators.
+                                                  \n\n- Dense plantings that reduce airflow.</string>
+
+    <string name="spider_mites_control"><b>Miticides:</b>\nApply specific miticides targeted at spider mites; follow recommended dosages and rotation practices to avoid resistance.
+                                        \n\n<b>Humidity Increase:</b>\nIncrease ambient humidity around plants by misting or using humidifiers in controlled environments.
+                                        \n\n<b>Biological Control:</b>\nIntroduce predatory mites (e.g., Phytoseiulus persimilis) or other beneficial insects that feed on spider mites.
+                                        \n\n<b>Water Spray:</b>\nRegularly spray plants with a strong jet of water to dislodge mites from the leaf surfaces.
+                                        \n\n<b>Sanitation:</b>\nRemove and destroy severely infested plant parts to reduce mite populations and prevent re-infestation.</string>
+
+    //Caterpillar
+    <string name="caterpillar">Caterpillars are the larval stage of butterflies and moths that feed voraciously on plant leaves, stems, and sometimes fruits. Their feeding activity can cause extensive defoliation, leading to weakened plants and significant crop losses. Depending on the species, repeated feeding can also create entry points for pathogens and reduce overall plant productivity.</string>
+
+    <string name="caterpillar_causes_appearance">- Presence of host plants that serve as food sources.
+                                                 \n\n- Warm temperatures accelerate breeding and development.
+                                                 \n\n- Favorable environmental conditions for egg laying and larval growth.
+                                                 \n\n- Reduced numbers of natural predators in the area.</string>
+
+    <string name="caterpillar_control"><b>Biological Control:</b>\nUse Bacillus thuringiensis (Bt) to target caterpillars; introduce natural predators like parasitic wasps to help control populations.
+                                       \n\n<b>Manual Removal:</b>\nHandpick caterpillars from plants during early infestations, especially in smaller gardens or low-pressure situations.
+                                       \n\n<b>Insecticidal Soaps:</b>\nApply insecticidal soaps or horticultural oils that interfere with caterpillar feeding and disrupt their development.
+                                       \n\n<b>Chemical Insecticides:</b>\nUse chemical insecticides as a last resort, ensuring adherence to label instructions to minimize harm to beneficial organisms.
+                                       \n\n<b>Physical Barriers:</b>\nEmploy row covers or netting to prevent moths from laying eggs on plants, thereby reducing caterpillar emergence.</string>
+
+    //Cucumber beetles
+    <string name="cucumber_beetles">Cucumber beetles are small, yellowish-green beetles that primarily target cucurbit crops such as cucumbers, squash, and melons. They feed on leaves, flowers, and sometimes fruits, and are notorious for transmitting diseases like bacterial wilt.
+        Their feeding not only directly damages the plants but also creates wounds that allow pathogens to enter, significantly affecting crop yield and quality.</string>
+
+    <string name="cucumber_beetles_causes_appearance">- The presence of cucurbit crops that attract the beetles.
+                                                      \n\n- Warm weather promotes beetle activity and reproduction.
+                                                      \n\n- Weeds or volunteer plants near fields provide additional food sources.
+                                                      \n\n- Specific plant volatiles that lure the beetles.</string>
+
+    <string name="cucumber_beetles_control"><b>Physical Barriers:</b>\nUse row covers during vulnerable growth stages to physically block beetles from reaching the plants.
+                                            \n\n<b>Chemical Control:</b>\nApply insecticides when necessary, following recommended guidelines to avoid harm to beneficial insects and prevent resistance.
+                                            \n\n<b>Cultural Practices:</b>\nPractice crop rotation and remove volunteer plants and weeds that can harbor cucumber beetles.
+                                            \n\n<b>Trap Cropping:</b>\nPlant trap crops that attract beetles away from the main crop, then manage or remove the trap crop to control beetle populations.</string>
+
+    //Root Knot Nematodes
+    <string name="root_knot_nematodes">Root-knot nematodes are microscopic, soil-dwelling roundworms that invade plant roots and cause the formation of galls or "knots." These galls disrupt the plant’s root system, impairing the uptake of water and nutrients and resulting in stunted growth, wilting, and lower yields.
+        They tend to thrive in warm soil conditions and are particularly problematic in monoculture systems where crop rotation is not practiced.</string>
+
+    <string name="root_knot_nematodes_causes_appearance">- Infested soil or residual infected plant debris.
+                                                         \n\n- Warm soil temperatures that favor nematode multiplication.
+                                                         \n\n- Monoculture practices that allow nematode populations to build up.
+                                                         \n\n- Poor crop rotation practices that do not interrupt the nematode life cycle.</string>
+
+    <string name="root_knot_nematodes_control"><b>Resistant Varieties:</b>\nPlant crop varieties that are resistant or tolerant to root-knot nematodes to minimize infection.
+                                               \n\n<b>Soil Solarization:</b>\nUse soil solarization by covering moist soil with clear plastic during the hottest months to reduce nematode populations.
+                                               \n\n<b>Crop Rotation:</b>\nRotate with non-host or less susceptible crops to interrupt the nematode life cycle and reduce population buildup.
+                                               \n\n<b>Nematicides:</b>\nApply chemical nematicides according to safety guidelines and recommended application rates as needed.
+                                               \n\n<b>Organic Amendments:</b>\nIncorporate compost or other organic matter to enhance soil health and support beneficial microorganisms that can suppress nematode activity.</string>
+
+
+    /* ======== Crop Cultivation ======== */
+    //Organic Farming
+    <string name="organic_farming">Organic farming is a method of crop cultivation that avoids synthetic fertilizers, pesticides, and genetically modified organisms (GMOs).
+        It relies on natural processes such as composting, crop rotation, and biological pest control to maintain soil health and ecosystem balance. This method is crucial for environmental sustainability, reducing chemical contamination, and improving food safety.</string>
+
+    <string name="organic_farming_step"><b>Soil Testing and Improvement:</b>\nBefore planting, conduct a soil test to determine the pH and organic matter content. Then, add fully decomposed organic compost or green manure to improve the soil structure.
+                                        \n\n<b>Selecting Appropriate Varieties:</b>\nChoose crop varieties that are well adapted to the local climate and have strong disease resistance, ensuring they meet organic standards.
+                                        \n\n<b>Natural Pest and Disease Control:</b>\nUse biological control methods, such as introducing beneficial insects, and employ physical measures like netting or traps to prevent pests and diseases.
+                                        \n\n<b>Crop Rotation and Intercropping:</b>\nArrange for crop rotation or intercropping to reduce the buildup of pests and diseases while maintaining balanced soil nutrients.
+                                        \n\n<b>Proper Irrigation and Drainage:</b>\nImplement water-saving techniques, such as drip irrigation, to prevent excess moisture that might lead to disease.</string>
+
+    <string name="organic_farming_precaution">- Follow all organic certification standards to ensure that no synthetic chemicals are used.
+                                               \n\n- Keep detailed records of fertilizer applications and pest/disease control measures so that improvements in management can be made over time.
+                                               \n\n- Protect the local ecosystem by avoiding the introduction of non-native species that could disrupt biodiversity.</string>
+
+    //Vertical Farming
+    <string name="vertical_farming">Vertical farming is a modern agricultural technique that grows crops in stacked layers, often indoors. This method reduces land use, optimizes water efficiency, and enables year-round production.</string>
+
+    <string name="vertical_farming_step"><b>System Design and Construction:</b>\nDesign multi-tier planting racks, wall-mounted systems, or tower structures to maximize vertical space. Install appropriate lighting (such as LED lights), ventilation, and temperature control equipment to create an optimal environment on every level.
+                                    \n\n<b>Environmental Monitoring and Adjustment:</b>\nUse sensors to monitor temperature, humidity, CO₂ concentration, and light intensity in real time, and adjust equipment settings based on the data to maintain a balanced environment.
+                                    \n\n<b>Nutrient and Irrigation Management:</b>\nEmploy hydroponic or aeroponic systems to ensure that crops on each level receive adequate water and nutrients, and set up a regular cleaning and maintenance schedule to prevent blockages and pathogen buildup.</string>
+
+    <string name="vertical_farming_precaution">- Ensure proper air circulation on every level to prevent high humidity that could lead to mold growth.
+                                               \n\n- Regularly inspect and maintain electrical systems and lighting equipment to avoid breakdowns that could interrupt crop production.
+                                               \n\n- Keep records of growth data for each level to guide future adjustments to the cultivation strategy.</string>
+
+    //Crop Rotations
+    <string name="crop_rotations">Crop rotation is the practice of growing different crops in the same field across seasons to maintain soil fertility and prevent pest buildup. This method improves soil structure, reduces dependency on chemical fertilizers, and minimizes disease spread.</string>
+
+    <string name="crop_rotations_step"><b>Developing a Rotation Plan:</b>\nDesign a multi-year crop rotation plan based on the nutritional requirements and family classifications of the crops (for example, following a heavy nitrogen-demand crop with a nitrogen-fixing crop). Prepare a detailed schedule that records what is planted in each season.
+                                       \n\n<b>Soil Monitoring:</b>\nRegularly test the soil for nutrient content, and use the results to adjust the rotation sequence and fertilization strategy.
+                                       \n\n<b>Disease and Pest Prevention:</b>\nAvoid planting crops from the same family in succession to reduce the accumulation of pathogens and pests in the soil.</string>
+
+    <string name="crop_rotations_precaution">- Adjust the rotation plan as needed based on local climate conditions and market demand.
+                                             \n\n- Ensure that the soil has enough time to recover between crops to avoid nutrient competition.
+                                             \n\n- Keep detailed records of crop performance to help optimize the rotation model over time.</string>
+
+    //Intercropping
+    <string name="intercropping">Intercropping involves growing two or more crop species together to maximize land efficiency and pest control. It enhances biodiversity, improves soil fertility, and reduces pest infestations naturally.</string>
+
+    <string name="intercropping_step"><b>Selecting Crop Pairs:</b>\nChoose crops with complementary growth cycles, root structures, and water and light requirements (for example, pairing maize with beans). Consider the competition and synergy between the crops to ensure mutual benefit.
+                                      \n\n<b>Designing the Planting Layout:</b>\nCreate a planting layout that specifies proper row spacing and intervals to ensure sufficient sunlight and air circulation; prepare a detailed planting diagram and schedule.
+                                      \n\n<b>Coordinated Management:</b>\nDevelop a unified plan for irrigation, fertilization, and pest/disease control that suits the different needs of the crops, and regularly inspect the field to make adjustments as needed.</string>
+
+    <string name="intercropping_precaution">- Prevent overcrowding by ensuring that one crop does not suppress the growth of another.
+                                            \n\n- Monitor the growth of each crop closely to detect any issues arising from competition.
+                                            \n\n- Take measures to prevent cross-infection of pests and diseases, possibly by implementing zoned management when necessary.</string>
+
+    //Precision Agriculture
+    <string name="precision_agriculture">Precision agriculture uses technology such as GPS, drones, and sensors to optimize farming practices. It reduces resource waste, increases yields, and enhances decision-making.</string>
+
+    <string name="precision_agriculture_step"><b>Data Collection and Monitoring:</b>\nDeploy sensors in the field to measure soil moisture, crop health, climate, and water conditions in real time. Additionally, use drones, satellite imagery, and geographic information systems (GIS) to gather detailed field images.
+                                              \n\n<b>Data Analysis and Decision-Making:</b>\nUtilize agricultural management software and big data analysis techniques to process the collected data, then adjust fertilization, irrigation, and pest/disease control strategies based on the analysis.
+                                              \n\n<b>Precise Application and Execution:</b>\nImplement techniques such as variable rate fertilization and precision irrigation to allocate resources exactly where they are needed. Record all management actions and outcomes for future reference and decision-making.</string>
+
+    <string name="precision_agriculture_precaution">- Ensure that all measurement equipment is properly calibrated and maintained on a regular basis.
+                                                    \n\n- Employ data analysts who are knowledgeable in both agriculture and information technology to correctly interpret the data.
+                                                    \n\n- Pay close attention to data security and backup procedures to prevent data loss that could negatively impact management decisions.</string>
+
+    //Hydroponics
+    <string name="hydroponics">Hydroponics is a soilless method of growing crops using nutrient-rich water solutions. This method is highly efficient, allowing plants to grow faster and use fewer resources. It is important for urban farming, reducing land use, and ensuring year-round food production.</string>
+
+    <string name="hydroponics_step"><b>System Setup:</b>\nSelect the appropriate hydroponic system—such as Nutrient Film Technique (NFT), deep water culture, or aeroponics—based on the crops being grown, and ensure that all pipes, containers, and water supply systems are securely installed and easy to maintain.
+                                    \n\n<b>Nutrient Solution Management:</b>\nPrepare a nutrient solution that suits the target crops, and regularly check its nutrient concentration and pH (typically maintained between 5.5 and 6.5). Also, replace or recirculate the nutrient solution at regular intervals to prevent salt buildup.
+                                    \n\n<b>Environmental Control:</b>\nInstall suitable LED grow lights, temperature control equipment, and humidity regulators to ensure that light and temperature meet the crops’ needs.
+                                    \n\n<b>Disease Prevention:</b>\nRegularly clean system pipes and growing containers to prevent the accumulation of algae and pathogens.</string>
+
+    <string name="hydroponics_precaution">- Strictly control the nutrient concentration and water quality to avoid imbalances that could harm plant growth.
+                                          \n\n- Address any mechanical or equipment issues promptly to prevent system failure.
+                                          \n\n- Ensure proper indoor ventilation to prevent high humidity, which could lead to mold and other issues.</string>
+
+
+    /* ======== Farm Management ======== */
+    //Irrigation Management
+    <string name="irrigation_management">Irrigation management ensures crops receive adequate water while minimizing waste. Efficient irrigation is critical for improving water conservation and preventing soil erosion.</string>
+
+    <string name="irrigation_management_step"><b>Assessing Water Needs:</b>\nDetermine the water requirements for the crops based on the crop type, soil properties, and local climate conditions, and then develop an irrigation plan that specifies the timing, frequency, and volume of water needed while adjusting for local rainfall.
+                                              \n\n<b>Installing and Testing the Irrigation System:</b>\nSelect the appropriate irrigation method—such as drip, sprinkler, or micro-spray irrigation—and ensure that the system is correctly installed. Regularly test the system to confirm that there are no leaks or blockages.
+                                              \n\n<b>Monitoring and Control:</b>\nUse soil moisture sensors and weather data to continuously monitor the soil’s water content, and adjust the irrigation schedule as needed to ensure that the crops receive the optimal amount of water.</string>
+
+    <string name="irrigation_management_precaution">- Regularly inspect pipes, sprinkler heads, and other equipment to avoid uneven watering due to aging or blockages.
+                                                    \n\n- Adapt the irrigation strategy flexibly during periods of drought or heavy rain to prevent water wastage or overwatering.
+                                                    \n\n- Schedule irrigation during early morning or late evening to minimize evaporation and reduce the risk of leaf diseases.</string>
+
+    //Harvest and Post-Harvest Management
+    <string name="harvest_n_post_harvest_management">Proper harvest and storage techniques ensure maximum yield retention and minimize food loss. It plays a crucial role in maintaining crop quality and extending shelf life.</string>
+
+    <string name="harvest_n_post_harvest_management_step"><b>Pre-Harvest Preparation:</b>\nDetermine the optimal harvest time based on the crop’s maturity, appearance, and taste, and prepare the necessary tools and equipment to ensure safe and efficient harvesting.
+                                                          \n\n<b>Managing the Harvest Process:</b>\nEstablish a standardized process for harvesting to ensure that crops are not delayed, which could compromise quality. Immediately after harvesting, sort, clean, and perform pre-cooling treatments on the crops.
+                                                          \n\n<b>Storage and Transportation:</b>\nSet up storage environments with controlled temperature, humidity, and ventilation to prevent spoilage, and develop an efficient logistics plan to ensure that products reach the market or processing facilities quickly.</string>
+
+    <string name="harvest_n_post_harvest_management_precaution">- Handle the crops gently during harvest to reduce mechanical damage.
+                                                                \n\n- Sort and package the produce promptly to avoid quality degradation due to prolonged exposure.
+                                                                \n\n- Regularly inspect storage facilities and transportation vehicles to ensure that environmental conditions meet the required standards.</string>
+
+    //Sustainable Farming Practices
+    <string name="sustainable_farming_practices">Sustainable farming integrates environmentally friendly techniques to maintain long-term productivity while reducing ecological impact.</string>
+
+    <string name="sustainable_farming_practices_step"><b>Developing an Environmentally Friendly Plan:</b>\nCreate a comprehensive sustainable development plan for the farm that covers energy conservation, soil protection, and biodiversity maintenance. Introduce eco-friendly technologies, such as solar panels, wind energy, and water-saving irrigation systems.
+                                                      \n\n<b>Implementing Ecological Farming Practices:</b>\nPrioritize biological pest control and reduce the use of harmful chemical fertilizers by using organic alternatives. Adopt no-till, conservation agriculture, and cover cropping practices to minimize soil erosion and maintain soil health.
+                                                      \n\n<b>Monitoring the Ecosystem:</b>\nRegularly assess key ecological indicators, such as soil health, carbon emissions, and biodiversity levels. Adjust the planting and management strategies based on these assessments, progressively moving toward a low-carbon, circular agricultural model.</string>
+
+    <string name="sustainable_farming_practices_precaution">- Ensure that sustainable practices are balanced with economic viability to keep the farm profitable.
+                                                            \n\n- Train all staff members to understand the importance of sustainability at every management stage.
+                                                            \n\n- Stay in touch with research institutions or government agencies to receive updates on the latest eco-friendly technologies and policies.</string>
+
+    //Livestock Integration
+    <string name="livestock_integration">Combining livestock with crop production enhances nutrient cycling and farm efficiency. It reduces waste and creates a balanced ecosystem.</string>
+
+    <string name="livestock_integration_step"><b>Planning and Design:</b>\nDevelop an integrated crop-livestock model that clearly defines the complementary relationship between crops and livestock, such as using livestock manure as fertilizer and using animals for weed control or pest management. Design a rational layout that clearly separates and alternates areas for crops and livestock activities.
+                                              \n\n<b>Management and Coordination:</b>\nEstablish a rotational grazing system to prevent overgrazing in any one area, and implement regular veterinary checks and biosecurity measures to maintain animal health.
+                                              \n\n<b>Resource Recycling:</b>\nProcess animal manure into compost to use as fertilizer for crops, thereby achieving nutrient recycling, and design the farm as a multi-functional ecological system that integrates both crop production and livestock management.</string>
+
+    <string name="livestock_integration_precaution">- Monitor for any potential cross-contamination between livestock and crops and ensure regular disinfection and hygienic management.
+                                                     \n\n- Manage the density of livestock carefully to avoid soil and water pollution caused by overgrazing.
+                                                     \n\n- Regularly monitor the health of the animals to prevent disease outbreaks that could affect the entire farm system.</string>
+
+    //Farm Financial Management
+    <string name="farm_financial_management">Managing farm finances effectively ensures profitability and long-term business sustainability.</string>
+
+    <string name="farm_financial_management_step"><b>Budgeting and Cost Control:</b>\nDevelop a detailed annual budget that outlines expected income, expenses, and planned investments. Establish a cost accounting system and regularly review expenditures to identify any issues and make prompt adjustments.
+                                                 \n\n<b>Diversifying Income Sources:</b>\nIn addition to traditional sales of farm products, explore other revenue streams such as value-added products, agritourism, or on-farm processing. Keep track of market trends and adjust the production mix accordingly.
+                                                  \n\n<b>Financial Record Keeping and Analysis:</b>\nUse comprehensive financial management software to ensure that every monetary transaction is recorded accurately. Regularly analyze financial statements to assess operational performance and identify potential risks.</string>
+
+    <string name="farm_financial_management_precaution">- Maintain transparent and accurate financial records to facilitate audits and future planning.
+                                                        \n\n- Monitor changes in the market and government policies and adjust business strategies promptly to mitigate risks.
+                                                        \n\n- Provide training for management personnel in basic financial literacy to improve their financial decision-making skills.</string>
+
+    //Soil Fertility Management
+    <string name="soil_fertility_management">Maintaining soil fertility ensures sustained crop productivity and reduces reliance on chemical fertilizers. Healthy soil enhances plant resilience to diseases and pests.</string>
+
+    <string name="soil_fertility_management_step"><b>Soil Testing and Analysis:</b>\nRegularly conduct soil tests to determine physical and chemical properties, such as pH, nutrient levels, and organic matter content. Develop a fertilization and soil improvement plan based on these test results.
+                                                  \n\n<b>Balanced Use of Fertilizers:</b>\nImprove soil structure by incorporating organic fertilizers (like compost, green manure, and animal manure) and supplement these with the appropriate amount of inorganic fertilizers for immediate nutrient supply, applying fertilizers precisely to avoid over- or under-fertilization.
+                                                  \n\n<b>Soil Conservation Measures:</b>\nUse mulching (with cover crops or plastic mulch) to reduce soil erosion and water loss, and adopt no-till or conservation tillage practices to minimize soil disturbance and maintain microbial balance.</string>
+
+    <string name="soil_fertility_management_precaution">- Adjust the fertilization strategy based on seasonal variations and crop requirements to avoid over-fertilization.
+                                                        \n\n- Ensure that the soil remains well aerated to prevent salt buildup from excessive fertilizer use.
+                                                        \n\n- Keep detailed records of soil improvement efforts to continually refine and adjust the management strategy for long-term soil health.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/Pest_Management_Fragment"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6"
+    tools:context=".PestManagementFragment">
+
+    <!-- Scroll Content -->
+    <ScrollView
+        android:id="@+id/pest_management_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top Header -->
+            <RelativeLayout
+                android:id="@+id/header_background"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="#D9D9D9"
+                android:orientation="horizontal">
+
+                <RelativeLayout
+                    android:id="@+id/header"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="16dp">
+
+                    <!-- Back Arrow Icon -->
+                    <ImageView
+                        android:id="@+id/P_menu_icon"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginLeft="8dp"
+                        android:layout_alignParentStart="true"
+                        android:src="@drawable/back_arrow"
+                        android:contentDescription="Back Arrow Icon" />
+
+                    <!-- Title -->
+                    <TextView
+                        android:id="@+id/pest_management_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@id/P_menu_icon"
+                        android:text="Pest Management"
+                        android:layout_marginStart="10dp"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:gravity="center" />
+                </RelativeLayout>
+            </RelativeLayout>
+
+            <!-- Today's Pest Management Knowledge -->
+            <RelativeLayout
+                android:id="@+id/todays_pest"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/header_background">
+
+                <!-- Today Pest Management Knowledge Title -->
+                <TextView
+                    android:id="@+id/todays_pest_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginTop="16dp"
+                    android:text="Today's Pest Management Knowledge"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+
+                <!-- Today Pest Management Knowledge Image -->
+                <ImageView
+                    android:id="@+id/todays_pest_image"
+                    android:layout_width="400dp"
+                    android:layout_height="200dp"
+                    android:layout_below="@id/todays_pest_title"
+                    android:layout_marginLeft="22dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/rounded_background"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/rats_n_mice" />
+
+                <!-- Today Pest Management Knowledge Text -->
+                <TextView
+                    android:id="@+id/todays_pest_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="130dp"
+                    android:layout_marginTop="132dp"
+                    android:text="Rats and Mice"
+                    android:textColor="@android:color/white"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+            </RelativeLayout>
+
+
+            <!-- Other Pest Management Knowledge -->
+            <RelativeLayout
+                android:id="@+id/other_pest"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/todays_pest"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:id="@+id/other_pest_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Other Pest Management Knowledge"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="25dp"/>
+
+
+                <!-- RecyclerView use for "Other Pest Management Knowledge" -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/otherPestRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/other_pest_title"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:nestedScrollingEnabled="false"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginRight="25dp"
+                    android:layout_marginBottom="8dp"/>
+
+            </RelativeLayout>
+
+            <!--Pest Management Videos-->
+            <RelativeLayout
+                android:id="@+id/other_pest_video"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/other_pest"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:id="@+id/pest_video"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pest Management Knowledge Videos"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginBottom="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Still on developing..."
+                    android:layout_below="@id/pest_video"
+                    android:gravity="center"/>
+
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="0dp"
+    android:layout_marginStart="2dp"
+    android:layout_marginEnd="1dp"
+    android:orientation="vertical">
+
+    <!-- Use FrameLayout to layer Image and Text -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center">
+
+        <!-- Image -->
+        <ImageView
+            android:id="@+id/disease_image"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/tomato_yellow_leaf_curl_virus"
+            android:background="@drawable/rounded_background"
+            android:clipToOutline="true" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/disease_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tomato Yellow\nLeaf Curl Virus"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+</LinearLayout>

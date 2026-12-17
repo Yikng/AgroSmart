@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/Harvest_n_Post_Harvest_Management"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F6F6"
+    tools:context=".harvest_n_post_harvest_management_info">
+
+    <!-- Scroll Content -->
+    <ScrollView
+        android:id="@+id/farms_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/harvest_n_post_harvest_management_image"
+                android:layout_width="wrap_content"
+                android:layout_height="355dp"
+                android:layout_marginTop="-10dp"
+                android:background="@drawable/rounded_background"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/harvest_n_post_harvest_management" />
+
+            <!-- Powdery Mildew Knowledge -->
+            <RelativeLayout
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/harvest_n_post_harvest_management_image">
+
+                <!-- Back Arrow Icon -->
+                <ImageView
+                    android:id="@+id/F_menu_icon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginLeft="15dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/back_arrow"
+                    android:contentDescription="Back Arrow Icon" />
+
+                <TextView
+                    android:id="@+id/harvest_n_post_harvest_management_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/F_menu_icon"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="17dp"
+                    android:text="Harvest and Post-Harvest Management:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/harvest_n_post_harvest_managemen_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/harvest_n_post_harvest_management_title"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/harvest_n_post_harvest_management"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Steps -->
+                <TextView
+                    android:id="@+id/harvest_n_post_harvest_managemen_steps"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="22dp"
+                    android:layout_below="@id/harvest_n_post_harvest_managemen_desc"
+                    android:text="Steps:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/steps_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/harvest_n_post_harvest_managemen_steps"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/harvest_n_post_harvest_management_step"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Precautions -->
+                <TextView
+                    android:id="@+id/harvest_n_post_harvest_management_precautions"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="22dp"
+                    android:layout_below="@id/steps_info"
+                    android:text="Precautions:"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/precautions_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/harvest_n_post_harvest_management_precautions"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/harvest_n_post_harvest_management_precaution"
+                    android:textAlignment="viewStart"
+                    android:justificationMode="inter_word"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="20dp"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
